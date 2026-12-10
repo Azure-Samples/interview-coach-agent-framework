@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <PackageVersion Include="Aspire.Hosting.Azure" Version="13.*" />
-    <PackageVersion Include="Aspire.Hosting.Azure.CosmosDB" Version="13.*" />
+    <PackageVersion Include="Aspire.Hosting.Azure.CosmosDB" Version="17.0.0" />
     <PackageVersion Include="Aspire.Hosting.Foundry" Version="13.*-*" />
     <PackageVersion Include="Aspire.Microsoft.EntityFrameworkCore.Cosmos" Version="13.*" />
     <PackageVersion Include="Azure.Identity" Version="1.*" />
